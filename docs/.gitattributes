@@ -1,0 +1,3 @@
+# Portfolio media is stored directly in Git, not in Git LFS.
+* -filter -diff -merge -text
+*.md diff text=auto
