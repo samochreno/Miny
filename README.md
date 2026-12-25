@@ -27,6 +27,8 @@ To win, reveal every safe tile and flag every mine.
 
 ## Videos
 
+GitHub can't play larger videos in the browser. Open one and choose **View raw** to download it.
+
 | Video | Length | What it shows |
 |---|---|---|
 | [Loss and retry](docs/videos/01-beginner-loss-and-retry.mp4) | 0:29 | Menu, flags, a mine and a new board |
